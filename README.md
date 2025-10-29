@@ -3,7 +3,7 @@ Java template-engine - Thymeleaf
 Project management - Maven
 API - Servlet, JPA, JSTL
 Server - Apache Tomcat 9
-DataBase - ORM(JDBC & Hibernate) MySQL
+DataBase - MySQL
 Pattern - MVC Application
 
 🎨Visual - CSS, SCSS, Bootstrap, JQuery, JS
